@@ -1,0 +1,23 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-powershell:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Run Windows PowerShell 5.1 smoke tests
+        shell: powershell
+        run: .\tests\Test-CodexProfileManager.ps1
+
+      - name: Run PowerShell 7 smoke tests
+        shell: pwsh
+        run: .\tests\Test-CodexProfileManager.ps1
