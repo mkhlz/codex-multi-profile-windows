@@ -1,0 +1,18 @@
+# Manager state and credentials must never be committed.
+.codex-profile-manager/
+profiles.json
+auth.json
+*.log
+*.tmp
+*.bak
+
+# PowerShell test and analysis output.
+TestResults/
+coverage.xml
+
+# Editor and operating-system files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
